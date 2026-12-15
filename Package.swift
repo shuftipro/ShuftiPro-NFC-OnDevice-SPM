@@ -3,7 +3,7 @@
 import PackageDescription
 
 let frameworkRepo = "ShuftiPro-NFC-OnDevice-SPM"
-let version = "1.0.0"
+let version = "1.0.1"
 
 // ShuftiPro.framework built WITH ShuftiOfflineKit (Podfile ON_DEVICE = true).
 let frameworkZip = "ShuftiPro.xcframework.zip"
@@ -29,7 +29,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/shuftipro/shufti-nfc-spm-dependencies.git", exact: "1.1.0")
+        .package(url: "https://github.com/shuftipro/shufti-nfc-spm-dependencies.git", exact: "1.1.1")
     ],
     targets: [
         .binaryTarget(
